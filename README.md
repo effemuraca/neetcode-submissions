@@ -1,4 +1,4 @@
-# NeetCode Solutions — @effemuraca
+# NeetCode Solutions (@effemuraca)
 
 > Synced automatically from [NeetCode.io](https://neetcode.io) · Repository: `neetcode-submissions`
 
@@ -13,9 +13,9 @@
 ## How GitHub Sync works
 
 1. **Connect your GitHub account** on [neetcode.io/profile/github](https://neetcode.io/profile/github).
-2. **Auto-commit** — every time you submit a solution on NeetCode, it is pushed here automatically (configurable by status).
-3. **Bulk Sync** — push all your past solutions at once from the GitHub settings page.
-4. **Manual sync** — from the submission history panel on any problem page, sync or remove individual submissions.
+2. **Auto-commit**: every time you submit a solution on NeetCode, it is pushed here automatically (configurable by status).
+3. **Bulk Sync**: push all your past solutions at once from the GitHub settings page.
+4. **Manual sync**: from the submission history panel on any problem page, sync or remove individual submissions.
 
 ---
 
@@ -62,10 +62,10 @@ Python For Beginners/python-hello-world/submission-0.py
 
 Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io/profile/github):
 
-- **Auto-commit toggle** — enable or disable automatic commits on submission
-- **Status filter** — sync all submissions or accepted only
-- **Rename repository** — rename this repo or start fresh with a new one
-- **Bulk Sync** — push all past solutions at once (rate-limited)
+- **Auto-commit toggle**: enable or disable automatic commits on submission
+- **Status filter**: sync all submissions or accepted only
+- **Rename repository**: rename this repo or start fresh with a new one
+- **Bulk Sync**: push all past solutions at once (rate-limited)
 
 ---
 
